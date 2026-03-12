@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ms-fabric": {
+      "command": "uvx",
+      "args": ["ms-fabric-mcp-server"],
+      "env": {
+        "AZURE_LOG_LEVEL": "warning",
+        "MCP_LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
